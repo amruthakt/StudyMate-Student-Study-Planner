@@ -1,11 +1,48 @@
-<div align="center">
+# StudyMate – Student Study Planner
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A responsive, modern web application built with React, TypeScript, Vite, and Tailwind CSS to help college students organize subjects, manage study tasks, track upcoming deadlines, and monitor overall study progress.
 
-  <h1>Built with AI Studio</h2>
+## Project Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```text
+├── index.html                      # Entry HTML with typography & metadata
+├── package.json                    # Dependencies and npm scripts
+├── vite.config.ts                  # Vite configuration
+└── src/
+    ├── main.tsx                    # React application entry point
+    ├── index.css                   # Tailwind CSS v4 & typography styles
+    ├── App.tsx                     # Root state coordinator & CRUD orchestration
+    ├── types/
+    │   └── study.ts                # TypeScript interfaces for Tasks & Subjects
+    ├── data/
+    │   └── sampleData.ts           # Initial college sample subjects & tasks
+    ├── utils/
+    │   ├── dateUtils.ts            # Date formatting & deadline status helpers
+    │   └── storage.ts              # localStorage persistence helpers
+    └── components/
+        ├── Sidebar.tsx             # Responsive sidebar & mobile navigation drawer
+        ├── Header.tsx              # Top navigation bar with Add Task CTA
+        ├── DashboardView.tsx       # Metrics, progress bars, and upcoming deadlines
+        ├── TasksView.tsx           # Task list, search, subject/status filters & sort
+        ├── SubjectsView.tsx        # Subject creation, inline renaming, and deletion
+        ├── TaskFormModal.tsx       # Create/Edit task modal with input validation
+        ├── TaskDetailModal.tsx     # Full task detail viewer with quick actions
+        └── ConfirmModal.tsx        # Confirmation dialog for delete/reset actions
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Running the Application Locally
 
-</div>
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build for production:
+   ```bash
+   npm run build
+   ```
